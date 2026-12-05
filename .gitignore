@@ -1,0 +1,9 @@
+.venv/
+.ansible/
+*.retry
+*.pem
+*.key
+*.qcow2
+*.img
+*.iso
+known_hosts
